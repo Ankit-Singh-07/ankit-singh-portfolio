@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══════════════════════════════════════════
+         TITLE & PRIMARY SEO META
+    ══════════════════════════════════════════ -->
+    <title>Ankit Singh | Full Stack Developer | AI &amp; Web Development</title>
+    <meta
+      name="description"
+      content="Ankit Singh is a B.Tech CSE student and Full Stack Developer building modern web applications, AI-powered solutions, and data-driven projects."
+    />
+    <meta
+      name="keywords"
+      content="Ankit Singh, Ankit Singh Full Stack Developer, Ankit Singh Developer, Ankit Singh B.Tech CSE, Ankit Singh Web Developer, MERN Stack Developer, React Developer, AI Web Development"
+    />
+    <meta name="author" content="Ankit Singh" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+
+    <!-- 
+      CANONICAL URL
+      REPLACE: After deploying to Vercel, update "your-portfolio-domain.com"
+      with your actual Vercel or custom domain (e.g. https://your-project.vercel.app/).
+    -->
+    <link rel="canonical" href="https://your-portfolio-domain.com/" />
+
+    <!-- ══════════════════════════════════════════
+         OPEN GRAPH (Facebook / LinkedIn)
+         REPLACE: update with your real Vercel/production domain after deployment.
+    ══════════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-portfolio-domain.com/" />
+    <meta property="og:site_name" content="Ankit Singh" />
+    <meta property="og:title" content="Ankit Singh | Full Stack Developer | AI &amp; Web Development" />
+    <meta
+      property="og:description"
+      content="Ankit Singh is a B.Tech CSE student and Full Stack Developer building modern web applications, AI-powered solutions, and data-driven projects."
+    />
+    <meta property="og:image" content="https://your-portfolio-domain.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Ankit Singh — Full Stack Developer &amp; AI Portfolio"
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- ══════════════════════════════════════════
+         TWITTER / X CARD
+         REPLACE: update with your real Vercel/production domain after deployment.
+    ══════════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ankit Singh | Full Stack Developer | AI &amp; Web Development" />
+    <meta
+      name="twitter:description"
+      content="Ankit Singh is a B.Tech CSE student and Full Stack Developer building modern web applications, AI-powered solutions, and data-driven projects."
+    />
+    <meta name="twitter:image" content="https://your-portfolio-domain.com/og-image.png" />
+    <meta name="twitter:image:alt" content="Ankit Singh — Full Stack Developer &amp; AI Portfolio" />
+    <!-- REPLACE: uncomment when you have a real Twitter/X handle -->
+    <!-- <meta name="twitter:site" content="@yourhandle" /> -->
+    <!-- <meta name="twitter:creator" content="@yourhandle" /> -->
+
+    <!-- ══════════════════════════════════════════
+         THEME & FAVICON
+    ══════════════════════════════════════════ -->
+    <meta name="theme-color" content="#0a0f1e" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- REPLACE: add apple-touch-icon.png to public/ then uncomment:
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    -->
+
+    <!-- ══════════════════════════════════════════
+         FONTS — Non-blocking preconnect & swap
+    ══════════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      />
+    </noscript>
+
+    <!-- ══════════════════════════════════════════
+         CRITICAL INLINE CSS — Instant dark theme & zero FOUC
+    ══════════════════════════════════════════ -->
+    <style>
+      html, body {
+        background-color: #0a0f1e !important;
+        color: #f1f5f9;
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: #0a0f1e;
+      }
+      .sr-only {
+        position: absolute !important;
+        width: 1px !important;
+        height: 1px !important;
+        padding: 0 !important;
+        margin: -1px !important;
+        overflow: hidden !important;
+        clip: rect(0, 0, 0, 0) !important;
+        white-space: nowrap !important;
+        border-width: 0 !important;
+      }
+      .focus\:not-sr-only:focus,
+      .sr-only:focus {
+        position: fixed !important;
+        top: 1rem !important;
+        left: 1rem !important;
+        z-index: 9999 !important;
+        width: auto !important;
+        height: auto !important;
+        padding: 0.5rem 1rem !important;
+        margin: 0 !important;
+        overflow: visible !important;
+        clip: auto !important;
+        white-space: normal !important;
+        background-color: #2563eb !important;
+        color: #ffffff !important;
+        border-radius: 0.5rem !important;
+        font-weight: 600 !important;
+        text-decoration: none !important;
+        box-shadow: 0 0 20px rgba(37, 99, 235, 0.4) !important;
+      }
+    </style>
+
+    <!-- ══════════════════════════════════════════
+         JSON-LD STRUCTURED DATA
+         REPLACE: Update "your-portfolio-domain.com" with your actual Vercel/production domain after deployment.
+    ══════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://your-portfolio-domain.com/#website",
+          "url": "https://your-portfolio-domain.com/",
+          "name": "Ankit Singh",
+          "description": "Personal portfolio of Ankit Singh — Full Stack Developer and B.Tech CSE student.",
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://your-portfolio-domain.com/#profilepage",
+          "url": "https://your-portfolio-domain.com/",
+          "name": "Ankit Singh — Full Stack Developer & AI Portfolio",
+          "isPartOf": { "@id": "https://your-portfolio-domain.com/#website" },
+          "about": { "@id": "https://your-portfolio-domain.com/#person" },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://your-portfolio-domain.com/"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://your-portfolio-domain.com/#person",
+          "name": "Ankit Singh",
+          "givenName": "Ankit",
+          "familyName": "Singh",
+          "jobTitle": "Full Stack Developer",
+          "description": "B.Tech Computer Science and Engineering student and Full Stack Developer specialising in React.js, Node.js, Express.js, and MongoDB.",
+          "url": "https://your-portfolio-domain.com/",
+          "sameAs": [
+            "https://github.com/Ankit-Singh-07",
+            "https://www.linkedin.com/in/ankit-singh-754237297"
+          ],
+          "knowsAbout": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "SQL",
+            "C++",
+            "Python",
+            "Power BI",
+            "Full Stack Web Development",
+            "Data Analysis",
+            "Artificial Intelligence"
+          ],
+          "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "Geeta University",
+            "description": "B.Tech Computer Science and Engineering, 2023–2027"
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Skip to main content (accessibility) -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg focus:font-semibold"
+    >
+      Skip to main content
+    </a>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

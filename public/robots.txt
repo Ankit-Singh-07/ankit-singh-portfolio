@@ -1,0 +1,8 @@
+# Ankit Singh — Portfolio
+
+# Allow all search engine bots to crawl all public pages
+User-agent: *
+Allow: /
+
+# REPLACE: After deploying to Vercel, update with your actual production domain
+Sitemap: https://your-portfolio-domain.com/sitemap.xml
