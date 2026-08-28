@@ -160,7 +160,7 @@ export default function About() {
         <SectionHeading
           eyebrow="About Me"
           title="Who is Ankit Singh?"
-          subtitle="A B.Tech Computer Science student and Full Stack Developer who loves building things for the web."
+          subtitle="A B.Tech Computer Science student and Full Stack Developer passionate about building modern web applications and AI-driven solutions."
         />
       </div>
 
@@ -205,10 +205,9 @@ export default function About() {
                   clean UI components to building robust server-side APIs and database schemas.
                 </p>
                 <p>
-                  Beyond web development, I have hands-on experience with{' '}
-                  <span className="text-brand-cyan font-medium">data analytics</span> using Power BI and SQL,
-                  and I&apos;ve worked on AI/ML-integrated projects that combine software engineering with
-                  intelligent decision-making.
+                  Beyond web development, I build{' '}
+                  <span className="text-brand-purple-light font-medium">AI-powered applications</span> and have hands-on experience with{' '}
+                  <span className="text-brand-cyan font-medium">data analytics</span> using Power BI and SQL, combining software engineering with intelligent decision-making.
                 </p>
                 <p>
                   I&apos;m currently focused on strengthening my full-stack skills, contributing to meaningful

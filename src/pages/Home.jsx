@@ -79,8 +79,8 @@ const highlights = [
 
 const typingWords = [
   'Full Stack Developer',
-  'Software Engineer',
-  'Web Developer',
+  'AI & Web Developer',
+  'MERN Stack Developer',
 ];
 
 export default function Home() {
@@ -126,12 +126,16 @@ export default function Home() {
 
               {/* Name */}
               <div style={{ animation: 'fadeUp 0.6s ease 0.1s both' }}>
+                <p className="text-brand-blue-light font-mono text-sm sm:text-base font-semibold mb-2 tracking-wide">
+                  Hi, I&apos;m
+                </p>
                 <h1
                   id="hero-heading"
                   className="text-5xl sm:text-6xl md:text-7xl font-black text-white leading-none tracking-tight"
                 >
                   Ankit{' '}
                   <span className="gradient-text">Singh</span>
+                  <span className="sr-only"> — Full Stack Developer</span>
                 </h1>
               </div>
 

@@ -58,7 +58,7 @@ export default function Certifications() {
                       {thumbnail && <source srcSet={thumbnail} type="image/webp" />}
                       <img
                         src={thumbnailJpg || thumbnail}
-                        alt={`${name} preview`}
+                        alt={`${name} - Certification for Ankit Singh`}
                         loading="lazy"
                         className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                         onError={(e) => {

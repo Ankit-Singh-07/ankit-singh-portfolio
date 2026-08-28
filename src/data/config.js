@@ -18,7 +18,7 @@ export const person = {
   title: 'Full Stack Developer',
   subtitle: 'B.Tech Computer Science & Engineering Student',
   tagline:
-    'Building modern, scalable web applications with React.js, Node.js, Express.js, MongoDB, and JavaScript. Passionate about clean code, user-focused design, and solving real-world problems through software.',
+    'Building modern, scalable web applications with React.js, Node.js, Express.js, MongoDB, JavaScript, Python, and AI. Passionate about clean code, user-focused design, and solving real-world problems through software.',
   education: 'B.Tech CSE — 2023–2027',
   university: 'Geeta University',
   status: 'B.Tech CSE Student (2023–2027)',
@@ -43,9 +43,9 @@ export const social = {
 // ─────────────────────────────────────────
 export const site = {
   url: import.meta.env.VITE_SITE_URL || 'https://ankit-singh-portfolio-seven.vercel.app',
-  title: 'Ankit Singh | Full Stack Developer | AI & Web Development',
+  title: 'Ankit Singh | Full Stack Developer & AI Developer',
   description:
-    'Ankit Singh is a B.Tech CSE student and Full Stack Developer building modern web applications, AI-powered solutions, and data-driven projects.',
+    'Ankit Singh is a Full Stack Developer and B.Tech CSE student specializing in React.js, Node.js, Express, MongoDB, AI, and scalable modern web development.',
   ogImage: '/og-image.png',
   locale: 'en_IN',
 };
@@ -63,7 +63,7 @@ export const resume = {
 // ─────────────────────────────────────────
 export const photo = {
   url: '/images/ankit-singh.jpg',
-  alt: 'Ankit Singh — Full Stack Developer',
+  alt: 'Ankit Singh - Full Stack Developer',
 };
 
 // ─────────────────────────────────────────

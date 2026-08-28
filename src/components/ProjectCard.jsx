@@ -49,7 +49,7 @@ export default function ProjectCard({ project, index = 0 }) {
         {image && !imgError ? (
           <img
             src={image}
-            alt={`${title} preview`}
+            alt={`${title} - Project by Ankit Singh`}
             className="project-card-image"
             loading="lazy"
             decoding="async"
