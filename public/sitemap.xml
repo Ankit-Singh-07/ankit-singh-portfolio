@@ -1,69 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  SITEMAP — Ankit Singh Portfolio
-  REPLACE: After deploying to Vercel, replace every instance of
-  "your-portfolio-domain.com" with your actual live domain (e.g. https://your-app.vercel.app).
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://your-portfolio-domain.com/</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/about</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/about</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/skills</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/skills</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/projects</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/projects</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/experience</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/experience</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/education</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/education</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/certificates</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/certificates</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/contact</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/contact</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://your-portfolio-domain.com/resume</loc>
+    <loc>https://ankit-singh-portfolio-seven.vercel.app/resume</loc>
     <lastmod>2026-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
