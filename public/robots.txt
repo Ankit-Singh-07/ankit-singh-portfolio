@@ -4,5 +4,4 @@
 User-agent: *
 Allow: /
 
-# REPLACE: After deploying to Vercel, update with your actual production domain
-Sitemap: https://your-portfolio-domain.com/sitemap.xml
+Sitemap: https://ankit-singh-portfolio-seven.vercel.app/sitemap.xml

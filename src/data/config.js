@@ -42,7 +42,7 @@ export const social = {
 // SITE / SEO
 // ─────────────────────────────────────────
 export const site = {
-  url: import.meta.env.VITE_SITE_URL || 'https://your-portfolio-domain.com',
+  url: import.meta.env.VITE_SITE_URL || 'https://ankit-singh-portfolio-seven.vercel.app',
   title: 'Ankit Singh | Full Stack Developer | AI & Web Development',
   description:
     'Ankit Singh is a B.Tech CSE student and Full Stack Developer building modern web applications, AI-powered solutions, and data-driven projects.',
